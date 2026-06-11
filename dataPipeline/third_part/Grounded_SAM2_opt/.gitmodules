@@ -1,0 +1,3 @@
+[submodule "sam2_opt"]
+	path = sam2_opt
+	url = git@github.com:FasterProcess/sam2_opt.git
